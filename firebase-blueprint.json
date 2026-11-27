@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "Template": {
+      "title": "Novel Template",
+      "description": "A visual novel template with plot points and characters.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title"]
+    },
+    "PlotPoint": {
+      "title": "Plot Point",
+      "description": "A single point in the story timeline.",
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "order": { "type": "integer" }
+      },
+      "required": ["text", "order"]
+    },
+    "Character": {
+      "title": "Character",
+      "description": "A conquerable character in the game.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "image": { "type": "string" }
+      },
+      "required": ["name"]
+    }
+  },
+  "firestore": {
+    "/templates": {
+      "schema": "Template",
+      "description": "Collection of novel templates."
+    },
+    "/templates/{templateId}/plotPoints": {
+      "schema": "PlotPoint",
+      "description": "Plot points for a specific template."
+    },
+    "/templates/{templateId}/characters": {
+      "schema": "Character",
+      "description": "Characters for a specific template."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "shadow of heart",
+  "description": "可自由输入模板和建立存档的ai对话恋爱游戏",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
