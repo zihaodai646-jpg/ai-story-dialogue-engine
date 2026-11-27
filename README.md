@@ -23,7 +23,7 @@
 ## 快速开始（使用你自己的 API 运行）
 
 ### 1. 环境准备
-- 安装 **[Node.js 20+](https://nodejs.org/)**（推荐下载 LTS 长期支持版）。
+- 安装 **[Node.js 20+](https://nodejs.org/)**（推荐下载 LTS 长期支持版）注意目前最推荐下载24.x版本，其余版本可能出现兼容性错误。
 - 前往 **[Google AI Studio](https://aistudio.google.com/apikey)** 创建你自己的 `GEMINI_API_KEY`。
 
 ### 2. 下载项目并安装依赖
